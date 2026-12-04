@@ -1,14 +1,16 @@
 ## De la Hipótesis a la Tesis: HPC y resiliencia a futuro
 
-
 ### Resumen
 
-El resumen debe contener una sítesis muy ajustada sobre **Situación problema** , **Materiales y métodos** que has utilizado y **Aportes y conclusiones** . Debe tener como máximo 350 palabras. De ser necesario se puede incluir un agradecimiento a instituciones que colaboraron (por ejemplo la del segundo autor).
+El resumen debe contener una síntesis muy ajustada sobre **Situación problema** , **Materiales y métodos** que has utilizado y **Aportes y conclusiones** . Debe tener como máximo 350 palabras. De ser necesario se puede incluir un agradecimiento a instituciones que colaboraron (por ejemplo la del segundo autor).
 
 ## Situación problema
 
-La computation de alto rendimiento (HPC) se encuentra en una encrucijada. Con el avance 
-Escribe el campo del conocimiento en el que se desarrolla el trabajo, cuál es el problema central y justifica por qué es necesario resolverlo (¿Cuáles serían los beneficios de hacerlo o los peligros de no hacerlo). 
+La computación de alto rendimiento (HPC) se encuentra en una encrucijada debido al rápido avance tanto en tamaño de los sistemas como las tecnologías que las requieren. El crecimiento acelerado de los nodos en sistemas actuales genera muchas problematica como el consumo de energía o la relación hardware - software para garantizar la eficiencia del sistema. Pero si ademas los arquitecturales se consideran los problemas cada vez mas complejos que deben resolver estos sistemas, tanto en el área cientifica como en el desarrollo de IA >>navaux_challenges_2023<<.
+
+Pero una de las cualidades de los sistemas de HPC resalta aun mas debido a estos problemas mas reciente y es la resiliencia de los mismos. Cuanto mayor es la cantidad de nodos que compone el sistema mayor va ser la probabilidad que una parte se caiga por algún error, aumentando el tiempo promedio entre fallos (MTBF), lo cual es desastroso para sistemas que necesitan alta disponibilidad o programas sensibles que deben ejecutarse por largos periodos. >>jia_software_2023<<
+
+En la actualidad
 
 ### Revisión bibliográfica sistemática
 Puedes utilizar el método PRISMA e incrustar la imágen del gráfico que se genera con bibliometrix desde R
@@ -34,7 +36,7 @@ Fuentes de datos admitidas
 * Extracciones parciales de redes sociales
 * Revisión de patentes o artículos de prensa (diarios, canales de noticias, agencias de prensa de gobiernos)
 * Base de datos de patentes
-* Interpretación o tratamiento de imágenes satelitales de la tierra o el espacio 
+* Interpretación o tratamiento de imágenes satelitales de la tierra o el espacio
 
 ### Métodos
 
@@ -43,7 +45,7 @@ Pon mucha atención en la calidad de los datos. Si tienes dudas respecto a una m
 
 Explica muy bien, sobre todo en las entrevistas y datos caprurados por encuentas la forma en que se seleccionó los casos.
 
-Si vas a utilizar código desarrolldo por ti, puede sejarlo en otra carpeta de github y hacer un link al algorítmo y código que utilizas. 
+Si vas a utilizar código desarrolldo por ti, puede sejarlo en otra carpeta de github y hacer un link al algorítmo y código que utilizas.
 
 Señala claramente que métodos utilizar para análisis de datos cualitativos y qué métodos utilizas para datos cuantitativos.
 
@@ -105,8 +107,14 @@ Para redactar esta sección con solidez académica, considera los siguientes eje
 
 * **Líneas de investigación futuras:** Propón extensiones concretas, viables y técnicamente fundamentadas. En lugar de sugerencias genéricas (como "aplicar el modelo a otros casos"), indica qué variables incorporar, qué restricciones relajar o cómo escalar la solución en próximas etapas.
 
-* **Declaración ética sobre IA:** Explica que es lo que has aportado tu al trabajo y expresa que herramientas de IA has utilizado para realizar este trabajo 
+* **Declaración ética sobre IA:** Explica que es lo que has aportado tu al trabajo y expresa que herramientas de IA has utilizado para realizar este trabajo
 
 
 cite: García Fontana, S. J. (2026). De la Hipótesis a la Tesis: HPC y resiliencia a futuro. doi:00.0000/00000000
-## Referencias Bibliogŕaficas
+
+<!-- onebib:references:start -->
+## References
+
+1. Jia, J., Liu, Y., Zhang, G., Gao, Y., & Qian, D. (2023). Software approaches for resilience of high performance computing systems: a survey. Frontiers of Computer Science, 17(4), 174105. https://doi.org/10.1007/s11704-022-2096-3
+1. Navaux, P. O. A., Lorenzon, A. F., & Serpa, M. D. S. (2023). Challenges in High-Performance Computing. Journal of the Brazilian Computer Society, 29(1), 51–62. https://doi.org/10.5753/jbcs.2023.2219
+<!-- onebib:references:end -->
